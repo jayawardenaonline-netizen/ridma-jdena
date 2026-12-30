@@ -300,6 +300,13 @@ dialog h3{margin:1rem 0 .2rem;font-size:1rem}dialog ul{margin:0;padding-left:1.2
 .trust{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;border-top:1px solid #eee4da;margin-top:1.4rem;padding-top:1.2rem;color:#8a817b;font-size:.85rem}
 .cpy{grid-column:1/-1;text-align:center;color:#8a817b;margin:0}
 @media(max-width:52rem){#register:not([hidden]),#login:not([hidden]){grid-template-columns:minmax(0,1fr);gap:1rem;padding:1rem!important}.side{min-height:12rem}}
+</style><style>.side>p.slogan{display:block}.side{min-width:0}</style><style>
+body:has(#login:not([hidden])) .top,body:has(#register:not([hidden])) .top{background:none;justify-content:flex-end;padding-bottom:0!important}
+body:has(#login:not([hidden])) .top::before,body:has(#register:not([hidden])) .top::before{content:none}
+#login:not([hidden]){grid-template-columns:1.1fr 1fr;max-width:82rem!important;padding-top:1rem!important}
+.side .slogan{font-size:clamp(1.3rem,2.3vw,2.15rem)}.side .slogan b{font-size:1.15em}
+#login .fs h2,.badge{color:#2a1a17}
+@media(max-width:52rem){#login:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 </style></head><body><main><section id="cover" class="cover">
 <header class="nav"><span class="brand">Ridma J’Dena</span><div class="acts"><button class="join" data-join>✨ Join our class</button><button class="join login" data-v="login">Log in</button><details><summary aria-label="Menu">☰</summary><div class="drop"><button data-to="cover"><span aria-hidden="true">🏠</span>Home</button><button data-to="aboutme"><span aria-hidden="true">👤</span>About</button><button data-to="classes"><span aria-hidden="true">🎓</span>Classes</button><button data-v="login"><span aria-hidden="true">🎬</span>Recordings</button><button data-to="classes" data-store><span aria-hidden="true">🛍️</span>Store</button><button data-to="social"><span aria-hidden="true">🌐</span>Social</button><button data-to="shop"><span aria-hidden="true">📚</span>Lessons</button><button data-to="pay"><span aria-hidden="true">💳</span>Payments</button><button data-to="reviews"><span aria-hidden="true">⭐</span>Reviews</button><button data-to="contact"><span aria-hidden="true">📞</span>Contact</button><button data-v="register"><span aria-hidden="true">✍️</span>Sign up</button><button data-v="login"><span aria-hidden="true">🔑</span>Sign in</button></div></details></div></header>
 <div class="stage">
